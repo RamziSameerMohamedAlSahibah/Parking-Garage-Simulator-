@@ -111,20 +111,20 @@ Function names below match the submitted source code.
 Compile with a C++ compiler that supports C++11 or later:
 
 ```bash
-g++ -std=c++11 -Wall -Wextra -pedantic ParkingGarageSimulator.cpp -o parking_garage
+g++ main.cpp -o MyRealProject
 ```
 
 Run:
 
 ```bash
-./parking_garage
+./MyRealProject
 ```
 
 On Windows with MinGW:
 
 ```bash
-g++ -std=c++11 -Wall -Wextra -pedantic ParkingGarageSimulator.cpp -o parking_garage.exe
-parking_garage.exe
+g++ -std=c++11 -Wall -Wextra -pedantic ParkingGarageSimulator.cpp -o MyRealProject.exe
+MyRealProject.exe
 ```
 
 ## Input Notes

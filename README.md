@@ -151,7 +151,3 @@ parking_garage.exe
 - `show_waitinglist` is implemented but is not currently connected to a menu option.
 - `pop` is implemented, but the current exit-history display retains records and reads the newest one with `peek`.
 - There is no separate sorting function. `show_vehcles` uses BST inorder traversal to display plate numbers in ascending order.
-
-## Testing
-
-Use the report's Testing section to record actual results. Add screenshots captured from real program runs. Do not label expected results as actual results until the tests have been executed.

@@ -3,7 +3,7 @@
 **Course:** CS212 – Data Structures  
 **Project:** Parking Garage Simulator  
 **Language:** C++  
-**Source file:** `ParkingGarageSimulator.cpp`
+**Source file:** `MyRealProject.cpp`
 
 ## Overview
 

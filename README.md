@@ -155,11 +155,3 @@ parking_garage.exe
 ## Testing
 
 Use the report's Testing section to record actual results. Add screenshots captured from real program runs. Do not label expected results as actual results until the tests have been executed.
-
-## Team / Submission
-
-Fill in the team names, university IDs, practical section, and submission date in the report. Team members should be from the same registered practical section if required by the project instructions.
-
-Place the source code, report, README, genuine screenshots, and any required supporting files in the shared repository or OneDrive folder. Verify that the shared link opens without requesting access. Each student should submit their own `.txt` file containing the shared link through their own eLearning account.
-
-Acknowledge AI-assisted content according to the university's academic integrity policy. Confirm project-topic approval with the course instructor before final registration or submission.

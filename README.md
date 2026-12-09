@@ -111,7 +111,7 @@ Function names below match the submitted source code.
 Compile with a C++ compiler that supports C++11 or later:
 
 ```bash
-g++ main.cpp -o MyRealProject
+msbuild MyRealProject.vcxproj /p:Configuration=Release /p:Platform=x64
 ```
 
 Run:
@@ -123,8 +123,7 @@ Run:
 On Windows with MinGW:
 
 ```bash
-g++ -std=c++11 -Wall -Wextra -pedantic ParkingGarageSimulator.cpp -o MyRealProject.exe
-MyRealProject.exe
+msbuild MyRealProject.vcxproj /p:Configuration=Release /p:Platform=x64
 ```
 
 ## Input Notes
